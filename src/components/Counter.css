@@ -1,0 +1,28 @@
+.counter {
+  border: 2px solid #ff9f4a;
+  padding: 25px;
+  text-align: center;
+  margin: 20px auto;
+  max-width: 300px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #fff5eb, #ffe8d9);
+  box-shadow: 8px 8px 16px #d9d9d9, -8px -8px 16px #ffffff;
+}
+
+.counter button {
+  margin: 5px;
+  padding: 10px 20px;
+  background-color: #ff9f4a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.counter button:hover {
+  background-color: #ff7e2e;
+  transform: scale(1.02);
+}

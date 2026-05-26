@@ -1,0 +1,44 @@
+.timer {
+  border: 2px solid #6c5ce7;
+  padding: 25px;
+  text-align: center;
+  margin: 20px auto;
+  max-width: 300px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #f0efff, #e6e4ff);
+  box-shadow: 8px 8px 16px #d9d9d9, -8px -8px 16px #ffffff;
+}
+
+.timer button {
+  margin: 5px;
+  padding: 10px 20px;
+  background-color: #6c5ce7;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.timer button:hover {
+  background-color: #5a4ad4;
+  transform: scale(1.02);
+}
+
+.timer input {
+  margin-top: 15px;
+  padding: 8px 12px;
+  border: 2px solid #dcd6ff;
+  border-radius: 30px;
+  outline: none;
+  text-align: center;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.timer input:focus {
+  border-color: #6c5ce7;
+  box-shadow: 0 0 8px #b2a9ff;
+}
